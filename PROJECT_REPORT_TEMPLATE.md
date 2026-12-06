@@ -69,13 +69,13 @@ These challenges were addressed through the use of Google Colab, proper project 
 ## 9. Group members and contributions
 
 
-1. Adebesin Victor Oluwatimileyin — [Actual contribution]
-2. Peter Emosivbe' Pierre — [Actual contribution]
-3. Ilozumba Nathaniel Chukwubuikem — [Actual contribution]
-4. Ibeh David Chukwuma — [Actual contribution]
-5. Agbaje Samuel Ifeoluwa — [Actual contribution]
-6. Aworetan Olabowale — [Actual contribution]
-7. Adesina Samuel — [Actual contribution]
+1. Adebesin Victor Oluwatimileyin — [Led the project development, trained the CNN model, developed the Streamlit application, managed GitHub and deployment, and coordinated the overall implementation.]
+2. Peter Emosivbe' Pierre — [Assisted with dataset research and understanding the MNIST dataset.]
+3. Ilozumba Nathaniel Chukwubuikem — [Contributed to project research and documentation.]
+4. Ibeh David Chukwuma — [Assisted with researching the CNN model and its application in image recognition.]
+5. Agbaje Samuel Ifeoluwa — [Contributed to testing and reviewing the model's predictions.]
+6. Aworetan Olabowale — [Assisted with researching the application interface and system functionality.]
+7. Adesina Samuel — [Contributed to organizing project information and documentation.]
 
 ## 10. Project links
 - Host link: https://group5-handwritten-digit-recognition-vp8de7ezcutfwvlipvb5w3.streamlit.app/
