@@ -1,9 +1,9 @@
 # HANDWRITTEN DIGIT RECOGNITION USING MACHINE LEARNING
 
 **Group:** 5  
-**Department:** [Insert department]  
-**Course:** [Insert course title/code]  
-**Institution:** [Insert institution]
+**Department:** Information Technology
+**Course:** Introduction To Machine Learning(BU-COS 325)  
+**Group:** Group A
 
 ## 1. Introduction
 Handwritten digits can look different from one person to another. This project
@@ -56,8 +56,7 @@ expected by the model, installing libraries, training time, and deployment
 configuration. State what the group actually did to address each issue.
 
 ## 9. Group members and contributions
-List each member's actual contribution. Confirm the allocation with all group
-members before submission; do not claim work that a member did not perform.
+
 
 1. Adebesin Victor Oluwatimileyin — [Actual contribution]
 2. Peter Emosivbe' Pierre — [Actual contribution]
@@ -67,12 +66,7 @@ members before submission; do not claim work that a member did not perform.
 6. Aworetan Olabowale — [Actual contribution]
 7. Adesina Samuel — [Actual contribution]
 
-## 10. Conclusion
-Summarise what the group built, what the evaluation showed, and what could be
-improved in future work. Base the conclusion on the completed implementation
-and measured results.
-
-## 11. Project links
-- Host link: [Insert working deployed application URL]
+## 10. Project links
+- Host link: https://group5-handwritten-digit-recognition-vp8de7ezcutfwvlipvb5w3.streamlit.app/
 - Dataset link: https://keras.io/api/datasets/mnist/
-- Repository link: [Insert public GitHub repository URL]
+- Repository link: https://github.com/Victor123-cell/group5-handwritten-digit-recognition
