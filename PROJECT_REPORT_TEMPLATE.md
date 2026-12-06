@@ -2,6 +2,7 @@
 
 **Group:** 5  
 **Department:** Information Technology
+
 **Course:** Introduction To Machine Learning(BU-COS 325)  
 **Group:** Group A
 
