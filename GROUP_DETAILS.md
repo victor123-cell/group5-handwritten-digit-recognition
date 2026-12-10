@@ -8,5 +8,4 @@
 6. Aworetan Olabowale
 7. Adesina Samuel
 
-Confirm everyone's real contribution with the group before completing the
-contribution section of the report or form.
+
